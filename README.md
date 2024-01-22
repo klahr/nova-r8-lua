@@ -29,10 +29,10 @@ local nova = require("nova-r8-lua/nova/nova")
 
 local g = nova.Game:new()
 
-while g.run() do
+while g:run() do
 end
 
-g.shutdown()
+g:shutdown()
 ```
 #### Run:
 ```bash

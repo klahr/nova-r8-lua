@@ -33,7 +33,7 @@ Similar to the actor, we obtain a pointer to the audio by calling `Game.get_audi
 
 The code structure is as follows:
 ```lua
-package.path = package.path .. ";../../nova/?.lua"
+package.path = package.path .. ";nova-r8-lua/nova/?.lua"
 local nova = require("nova")
 
 local g = nova.Game:new()

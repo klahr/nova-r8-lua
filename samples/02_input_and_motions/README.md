@@ -20,7 +20,7 @@ The goal is to make the triangle on the screen perform a complete rotation every
 ### 1. Detect Keypress
 During each update, the code checks if the `r` key is pressed.
 ```lua
-package.path = package.path .. ";../../nova/?.lua"
+package.path = package.path .. ";nova-r8-lua/nova/?.lua"
 local nova = require("nova")
 
 local g = nova.Game:new()
@@ -40,7 +40,7 @@ To initiate the rotation, the actor representing the triangle needs to be retrie
 
 The code structure is as follows:
 ```lua
-package.path = package.path .. ";../../nova/?.lua"
+package.path = package.path .. ";nova-r8-lua/nova/?.lua"
 local nova = require("nova")
 
 local g = nova.Game:new()

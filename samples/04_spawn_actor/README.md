@@ -19,7 +19,7 @@ When the left button is pressed, a new `Actor` is spawned. As long as the `Actor
 
 The code structure is as follows:
 ```lua
-package.path = package.path .. ";../../nova/?.lua"
+package.path = package.path .. ";nova-r8-lua/nova/?.lua"
 local nova = require("nova")
 
 local g = nova.Game:new()

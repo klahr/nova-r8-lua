@@ -1,0 +1,35 @@
+{
+  "textures": [
+    {
+      "id": "TriangleTex",
+      "filename": "assets/triangle.png"
+    }
+  ],
+  "materials": [
+    {
+      "id": "TriangleMat",
+      "textures": [
+        "TriangleTex"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "TriangleScn",
+      "actors": [
+        {
+          "id": "TriangleAct",
+          "material": "TriangleMat",
+          "size": {
+            "width": 256.0,
+            "height": 256.0
+          },
+          "position": {
+            "x": 512.0,
+            "y": 384.0
+          }
+        }
+      ]
+    }
+  ]
+}
