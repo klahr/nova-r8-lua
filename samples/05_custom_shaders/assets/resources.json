@@ -1,0 +1,49 @@
+{
+  "audios": [
+    {
+      "id": "Gunshot",
+      "filename": "assets/gunshot.ogg"
+    }
+  ],
+  "textures": [
+    {
+      "id": "TriangleTex",
+      "filename": "assets/triangle.png"
+    }
+  ],
+  "shaders": [
+    {
+      "id": "Custom",
+      "frag_filename": "assets/custom.frag",
+      "vert_filename": "assets/custom.vert"
+    }
+  ],
+  "materials": [
+    {
+      "id": "TriangleMat",
+      "shader": "Custom",
+      "textures": [
+        "TriangleTex"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "TriangleScn",
+      "actors": [
+        {
+          "id": "TriangleAct",
+          "material": "TriangleMat",
+          "size": {
+            "width": 256.0,
+            "height": 256.0
+          },
+          "position": {
+            "x": 512.0,
+            "y": 384.0
+          }
+        }
+      ]
+    }
+  ]
+}
