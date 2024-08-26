@@ -27,9 +27,9 @@ nova-r8-tutorials
 └── main.lua
 ```
 Initiate the `main.lua` file by creating a `Game` instance and importing the necessary dependency, `nova`.
-```python
-#!/usr/bin/env python
-from nova import *
+```lua
+package.path = package.path .. ";nova-r8-lua/nova/?.lua"
+local nova = require("nova")
 ```
 Verify the setup by creating a virtual environment, installing Nova r8 and run it using the following command:
 ```bash
