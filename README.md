@@ -20,7 +20,7 @@ Create a new directory with a file named `main.lua` with a virtual environment.
 $ mkdir my-game
 $ cd my-game
 $ touch main.lua
-$ git clone https://git.sr.ht/~klahr/nova-r8-lua
+$ git clone https://github.com/klahr/nova-r8-lua
 ```
 
 Add the following content to the `main.lua` file to instantiate a blank window.
@@ -43,9 +43,9 @@ $ luajit ./main.lua
 Refer to the [Nova r8][nova-r8] project for comprehensive references.
 
 ## Maintainers
-[~klahr](https://sr.ht/~klahr)
+[~klahr](https://github.com/klahr)
 
 ## Contributing
 We enthusiastically encourage and welcome contributions.
 
-[nova-r8]: https://git.sr.ht/~klahr/nova-r8
+[nova-r8]: https://github.com/klahr/nova-r8
